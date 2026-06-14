@@ -1,0 +1,16 @@
+OSS 스트리밍 알고리즘 실험 요약
+================================
+전체 레코드 수: 1,000,209
+고유 사용자 수: 6,040
+고유 영화 수: 3,706
+고유 사용자-영화 쌍 수: 1,000,209
+
+[Bloom Filter]
+bit=5,000,000, hash=3, FPR=0.087900, memory=0.5960MB, time=12.1421s
+bit=10,000,000, hash=5, FPR=0.008650, memory=1.1921MB, time=14.7942s
+bit=20,000,000, hash=7, FPR=0.000250, memory=2.3842MB, time=17.4918s
+
+[Count-Min Sketch]
+width=1,000, depth=3, MAE=351.4838, avg_rel_error=23.996312, memory=0.0114MB, time=11.3605s
+width=5,000, depth=5, MAE=1.7145, avg_rel_error=0.048651, memory=0.0954MB, time=14.0216s
+width=10,000, depth=7, MAE=0.0084, avg_rel_error=0.000036, memory=0.2670MB, time=16.7549s
